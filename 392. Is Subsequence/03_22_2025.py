@@ -1,8 +1,11 @@
-# https://leetcode.com/problems/is-subsequence/
+# submission: https://leetcode.com/problems/is-subsequence/submissions/1582682551/
+# runtime: 1 ms (beats 35.18%), memory: 17.65 MB (beats 100.00%)
+# 4 min
+# 1) array and 2) two-pointer
 
-# took 4 min
 # TC: O(|t|), where |t| is the length of 't'
 # SC: O(1)
+
 
 # This can be seen as the two-pointer algorithm, where each pointer is 'pos' and 'c'.
 

@@ -1,9 +1,11 @@
 # submission: https://leetcode.com/problems/is-subsequence/submissions/1787305905/
-# runtime: 0 ms, memory: 71.76 MB
-
+# runtime: 0 ms (100.00%), memory: 17.76 MB (100.00%)
 # 7 min
+# 1) array and 2) two-pointer
+
 # TC: O(|t|), where |t| is the length of t
 # SC: O(1)
+
 
 # the main idea for this solution is using two pointers and greedily checking if the characters in s are in t in order.
 
