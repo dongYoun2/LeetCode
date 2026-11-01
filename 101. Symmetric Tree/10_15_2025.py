@@ -1,9 +1,9 @@
 # submission: https://leetcode.com/problems/symmetric-tree/submissions/1802361992/
-# runtime: 0 ms, memory: 17.9 MB
-
+# runtime: 0 ms (beats 100.00%), memory: 17.9 MB (beats 100.00%)
 # 13 min
-# TC: O(n), where n is the number of nodes in the tree
-# SC: O(h), where h is the height of the tree
+# recursive approach (same method as the "05_08_2025.py")
+
+# complexity the same as the "05_08_2025.py"
 
 
 # felt a little tricky at first, but quite straightforward once you think of how to compare whether two trees are mirrored or not recursively.

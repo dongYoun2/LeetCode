@@ -1,11 +1,14 @@
 # submission: https://leetcode.com/problems/symmetric-tree/submissions/1629035090/
-# runtime: 0 ms, memory: 18.15 MB
-
+# runtime: 0 ms (beats 100.00%), memory: 18.15 MB (beats 100.00%)
 # 17 min
+# iterative approach with a queue; BFS by level
+
 # TC: O(n), where n is the number of nodes in the tree
 # SC: O(n + n) -> O(n) (queue space, `level_nodes` list)
 
-# This solutuion is for the follow-up quesiton. I solved it with iterative approach using a queue.
+
+# This solutuion is for the follow-up quesiton. I solved it with an iterative approach using a queue.
+
 
 # Definition for a binary tree node.
 # class TreeNode:

@@ -1,9 +1,11 @@
 # submission: https://leetcode.com/problems/symmetric-tree/submissions/1629025873/
-# runtime: 0 ms, memory: 17.87 MB
-
+# runtime: 0 ms (beats 100.00%), memory: 17.87 MB (beats 100.00%)
 # 10 min
+# recursive approach 
+
 # TC: O(n), where n is the number of nodes in the tree
 # SC: O(h), where h is the height of the tree (recursion stack space)
+
 
 # From LeetCode Top Interview 150 - Binary Tree General
 
