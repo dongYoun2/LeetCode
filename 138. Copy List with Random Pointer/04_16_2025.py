@@ -1,7 +1,8 @@
-# problem: https://leetcode.com/problems/copy-list-with-random-pointer/
 # submission: https://leetcode.com/problems/copy-list-with-random-pointer/submissions/1608672045/
-
+# runtime: 42 ms (beats 89.71%), memory: 18.84 MB (beats 100.00%)
 # 25 min
+# solved using hash table and array (using array indices to reference the nodes is not a preferred approach for the linked list problems)
+
 # TC: O(n + n) -> O(n), where n is the number of nodes
 # SC: O(n + n) -> O(n) (for `node_to_idx` and `cp_node_list`)
 

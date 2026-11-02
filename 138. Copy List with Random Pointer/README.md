@@ -7,7 +7,9 @@
 This approach uses a hashmap to map each original node to its clone in two simple passes.
 
 
-- [Submission](https://leetcode.com/problems/copy-list-with-random-pointer/submissions/1794296806/) (Runtime: 50 ms, Memory: 18.6 MB)
+[Submission](https://leetcode.com/problems/copy-list-with-random-pointer/submissions/1794296806/)—Runtime: 50 ms (Beats 44.90%), Memory: 18.6 MB (Beats 100.00%)
+
+
 - TC: $O(n)$, where $n$ is the number of nodes in the linked list.
 - SC: $O(n)$
 
@@ -54,7 +56,10 @@ The code below has three steps:
 
 This approach solves the problem in $O(1)$ space.
 
-- [Submission](https://leetcode.com/problems/copy-list-with-random-pointer/submissions/1794300119/) (Runtime: 44 ms, Memory: 18.64 MB)
+
+[Submission](https://leetcode.com/problems/copy-list-with-random-pointer/submissions/1794300119/)—Runtime: 44 ms (Beats 81.53%), Memory: 18.64 MB (Beats 18.64%)
+
+
 - TC: $O(n)$
 - SC: $O(1)$
 
