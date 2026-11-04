@@ -5,7 +5,8 @@
 
 This solution is written by ChatGPT.
 
-- [Submission](https://leetcode.com/problems/remove-duplicate-letters/submissions/1800443203/) (Runtime: 3 ms, Memory: 17.79 MB)
+[Submission](https://leetcode.com/problems/remove-duplicate-letters/submissions/1800443203/)—Runtime: 3 ms (Beats 57.25%), Memory: 17.79 MB (Beats 100.00%)
+
 - TC: $O(n)$, where $n$ is the length of the input string `s`.
 - SC: $O(k)$ -> $O(1)$, where $k$ is the number of unique characters in the input string `s`. It's asymptotically $O(1)$ since the maximum value of $k$ is 26 (the number of letters in the English alphabet).
 
