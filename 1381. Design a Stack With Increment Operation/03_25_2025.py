@@ -1,8 +1,16 @@
-# https://leetcode.com/problems/design-a-stack-with-increment-operation/
-
+# submission: https://leetcode.com/problems/design-a-stack-with-increment-operation/submissions/1585915799/
+# runtime: 39 ms (beats 43.68%), memory: 18.84 MB (100.00%)
 # 11 min
-# TC: push - O(1), pop - O(1), increment - O(k)
+# stack-related problem
+
+
+# TC: push - O(1), pop - O(1), increment - O(min(n, k)^2) (since deque is used)
+# - indexing for deque takes longer towards the middle, so O(k) worst case (indexing for list takes O(1) time)
 # SC: O(maxSize)
+
+
+# improvements may be reducing increment(...) to O(1) time, and use LBYL (Look Before You Leap) style instead of EAFP (Easier to Ask for Forgiveness than Permission) in pop(...)
+
 
 from collections import deque
 

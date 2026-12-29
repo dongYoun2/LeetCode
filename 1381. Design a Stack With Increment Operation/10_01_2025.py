@@ -1,8 +1,11 @@
 # submission: https://leetcode.com/problems/design-a-stack-with-increment-operation/submissions/1788207019/
-# runtime: 38 ms, memory: 18.73 MB
-
+# runtime: 38 ms (beats 49.04%), memory: 18.73 MB (beats 100.00%)
 # 5 min
-# TC: O(1) for push, pop, and O(min(n, k) for increment, where n is the length of the stack and k is the number of elements to increment.
+# stack-related problem
+
+
+# TC: O(1) for push, pop, and O(min(n, k)^2) for increment, where n is the length of the stack and k is the number of elements to increment.
+# - increment(...)'s TC has square due to the 'deque' data structure (refer to the "03_25_2025.py" for details)
 # SC: O(maxSize) for the stack
 
 
